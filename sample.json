@@ -1,0 +1,17 @@
+[
+  {
+    "id": "A",
+    "topic": "telescope",
+    "body": "telescope tour starts at nine"
+  },
+  {
+    "id": "B",
+    "topic": "garden",
+    "body": "garden tour starts at six"
+  },
+  {
+    "id": "C",
+    "topic": "gallery",
+    "body": "gallery opens at ten"
+  }
+]

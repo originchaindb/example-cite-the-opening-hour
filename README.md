@@ -1,6 +1,6 @@
 # Cite the opening hour
 
-**Observatory tours** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3601) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#cite-the-opening-hour)
+**Observatory tours** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3601)
 
 **When does the telescope tour start?** A visitor asks a simple question. Retrieval augmented generation gives a language model the relevant note before it writes an answer, so the visitor can check the source.
 
